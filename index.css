@@ -50,3 +50,6 @@
   object-fit: cover;
   display: block;
 }
+.adventure-card img:hover{
+  filter: brightness(50%);
+}
